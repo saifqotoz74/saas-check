@@ -1,0 +1,5 @@
+[
+  {"name": "GitHub status", "url": "https://www.githubstatus.com/api/v2/status.json", "statuspage": true},
+  {"name": "Dropbox login page", "url": "https://www.dropbox.com/login", "expect_text": "Dropbox", "max_ms": 3000},
+  {"name": "Your app health", "url": "https://example.com/health", "expect_status": 200}
+]
